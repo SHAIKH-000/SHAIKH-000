@@ -54,11 +54,19 @@ I believe good analysis is not about complicated charts. It is about making the 
 
 </td> <td width="40%" valign="middle" align="center">
 
-<img src="https://media1.tenor.com/m/YNqsJbmb_yMAAAAd/coding.gif" width="300" alt="Animated young developer working on a laptop"/>
+<img src="https://media1.tenor.com/m/YNqsJbmb_yMAAAAd/coding.gif" width="100%" alt="Animated young developer working on a laptop"/>
 
-<br/><br/>
+<br/>
 
-<table> <tr><td align="right"><sub><b>NAME</b></sub></td><td align="left">Shaikh Ayan</td></tr> <tr><td align="right"><sub><b>ROLE</b></sub></td><td align="left">Data Analyst</td></tr> <tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher · 1.5 years in accounting</td></tr> <tr><td align="right"><sub><b>EDUCATION</b></sub></td><td align="left">BCA, 2nd Year</td></tr> <tr><td align="right"><sub><b>UNIVERSITY</b></sub></td><td align="left">Asian International University, Manipur</td></tr> <tr><td align="right"><sub><b>LOCATION</b></sub></td><td align="left">Surat, Gujarat</td></tr> <tr><td align="right"><sub><b>FOCUS</b></sub></td><td align="left">Analytics · BI · Data Science</td></tr> </table>
+<table width="100%">
+<tr><td align="right"><sub><b>NAME</b></sub></td><td align="left"><b>Shaikh Ayan</b></td></tr>
+<tr><td align="right"><sub><b>ROLE</b></sub></td><td align="left"><b>Data Analyst</b></td></tr>
+<tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher · 1.5 years in accounting</td></tr>
+<tr><td align="right"><sub><b>EDUCATION</b></sub></td><td align="left">BCA, 2nd Year</td></tr>
+<tr><td align="right"><sub><b>UNIVERSITY</b></sub></td><td align="left">Asian International University, Manipur</td></tr>
+<tr><td align="right"><sub><b>LOCATION</b></sub></td><td align="left">Surat, Gujarat</td></tr>
+<tr><td align="right"><sub><b>FOCUS</b></sub></td><td align="left">Analytics · BI · Data Science</td></tr>
+</table>
 
 </td> </tr> </table>
 </div>
@@ -228,12 +236,12 @@ The lab is always active. I keep exploring new datasets, testing ideas, and buil
 
 <br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:D9667A,50:7A3E7E,100:2A1B4F&height=125&section=header&text=CHAPTER%2004%20%C2%B7%20WHAT%27S%20NEXT&fontSize=24&fontColor=FFF1E0&fontAlignY=44&animation=fadeIn" alt="CHAPTER 04 - WHAT'S NEXT"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1026,35:7A3E7E,70:D9667A,100:F4A27C&height=170&section=header&text=CHAPTER%2004%20%C2%B7%20WHAT%27S%20NEXT&fontSize=28&fontColor=FFF1E0&animation=fadeIn" alt="CHAPTER 04 - WHAT'S NEXT"/>
 
 <div align="center">
 What's Next?
 
-<br/> <img src="https://user-images.githubusercontent.com/74038190/221352987-68da234d-4d62-4e9d-9d7f-098dc657c2dc.gif" width="100%" height="240" alt="Animated wave statistics"/>
+<br/> <img src="https://user-images.githubusercontent.com/74038190/212741999-016fddbd-617a-4448-8042-0ecf907aea25.gif" width="520" alt="Animated isometric coding workspace"/>
 
 <br/><br/>
 
