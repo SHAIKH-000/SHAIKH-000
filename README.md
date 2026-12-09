@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,22:2A1B4F,48:3E8E9C,72:7A3E7E,88:D9667A,100:FAD7A0&height=330&section=header&text=SHAIKH%20AYAN&fontSize=68&fontColor=FFF1E0&fontAlignY=38&desc=DATA%20ANALYST%20%C2%B7%20DATA%20SCIENCE%20%C2%B7%20BUSINESS%20INTELLIGENCE&descSize=15&descAlignY=60&animation=fadeIn" alt="Shaikh Ayan - Data Analyst, Data Science and Business Intelligence"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:0B1026,22:2A1B4F,48:3E8E9C,72:7A3E7E,88:D9667A,100:FAD7A0&height=300&section=header&text=SHAIKH%20AYAN&fontSize=70&fontColor=FFF1E0&fontAlignY=38&desc=DATA%20ANALYST%20%C2%B7%20DATA%20SCIENCE%20%C2%B7%20BUSINESS%20INTELLIGENCE&descSize=15&descAlignY=60&animation=fadeIn" alt="Shaikh Ayan - Data Analyst, Data Science and Business Intelligence"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=25&duration=2500&pause=850&color=D9667A&center=true&vCenter=true&width=720&lines=Data+Analyst;BCA+Student;Accounting+to+Analytics;Surat%2C+Gujarat;Building+With+Data"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Data%20Analyst-1B1B3A?style=flat-square&labelColor=1B1B3A&color=7A3E7E" alt="Data Analyst"/> <img src="https://img.shields.io/badge/1.5%20Years%20Accounting-1B1B3A?style=flat-square&labelColor=1B1B3A&color=D9667A" alt="1.5 years accounting"/> <img src="https://img.shields.io/badge/BCA%202nd%20Year-1B1B3A?style=flat-square&labelColor=1B1B3A&color=3E8E9C" alt="BCA 2nd year"/> <img src="https://img.shields.io/badge/Asian%20International%20University-1B1B3A?style=flat-square&labelColor=1B1B3A&color=7A3E7E" alt="Asian International University"/> <img src="https://img.shields.io/badge/Surat%20%C2%B7%20Gujarat-1B1B3A?style=flat-square&labelColor=1B1B3A&color=F4A27C" alt="Surat, Gujarat"/> <img src="https://img.shields.io/badge/Fresher-1B1B3A?style=flat-square&labelColor=1B1B3A&color=D9667A" alt="Fresher"/>
+<img src="https://img.shields.io/badge/Data%20Analyst-1B1B3A?style=flat-square&labelColor=1B1B3A&color=7A3E7E" alt="Data Analyst"/> <img src="https://img.shields.io/badge/BCA%202nd%20Year-1B1B3A?style=flat-square&labelColor=1B1B3A&color=3E8E9C" alt="BCA 2nd year"/> <img src="https://img.shields.io/badge/Asian%20International%20University-1B1B3A?style=flat-square&labelColor=1B1B3A&color=7A3E7E" alt="Asian International University"/> <img src="https://img.shields.io/badge/Surat%20%C2%B7%20Gujarat-1B1B3A?style=flat-square&labelColor=1B1B3A&color=F4A27C" alt="Surat, Gujarat"/>
 
 <br/><br/>
 
@@ -14,11 +14,19 @@
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=SHAIKH-000&theme=tokyonight&hide_border=true&background=0B1026&stroke=7A3E7E&ring=F4A27C&fire=F4A27C&currStreakNum=FFF1E0&sideNums=FFF1E0&currStreakLabel=F4A27C&sideLabels=9ED8DB&dates=9ED8DB" alt="GitHub contribution streak of SHAIKH-000"/>
+<img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="500" alt="Animated developer analyzing data on two monitors"/>
 
 <br/>
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9be4d344-6782-461a-b5a6-32a07bf7b34e" width="100%" alt="Animated hello"/>
+<sub>Code · Data · Decisions — from BCA basics to real analysis.</sub>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=700&size=56&duration=2000&pause=600&color=F4A27C&center=true&vCenter=true&width=950&lines=Hello;%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87;%D8%B3%D9%84%D8%A7%D9%85;%D9%85%D8%B1%D8%AD%D8%A8%D8%A7;%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85;Bonjour;Hola;Hallo;%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF;%E4%BD%A0%E5%A5%BD;Merhaba;Ciao" alt="Animated greetings in twelve languages"/>
+
+<br/>
+
+<b>&#x1F31F; Hello &#183; नमस्ते &#183; سلام &#183; مرحبا &#183; السلام عليكم &#183; Bonjour &#183; Hola &#183; Hallo &#183; こんにちは &#183; 你好 &#183; Merhaba &#183; Ciao &#x1F31F;</b>
 
 </div>
 
@@ -46,11 +54,11 @@ I believe good analysis is not about complicated charts. It is about making the 
 
 </td> <td width="40%" valign="middle" align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="260" alt="Animated person working on a laptop"/>
+<img src="https://media1.tenor.com/m/YNqsJbmb_yMAAAAd/coding.gif" width="300" alt="Animated young developer working on a laptop"/>
 
 <br/><br/>
 
-<table> <tr><td align="right"><sub><b>NAME</b></sub></td><td align="left">Shaikh Ayan</td></tr> <tr><td align="right"><sub><b>ROLE</b></sub></td><td align="left">Data Analyst</td></tr> <tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher · 1.5 yrs accounting</td></tr> <tr><td align="right"><sub><b>EDUCATION</b></sub></td><td align="left">BCA, 2nd Year</td></tr> <tr><td align="right"><sub><b>UNIVERSITY</b></sub></td><td align="left">Asian International University, Manipur</td></tr> <tr><td align="right"><sub><b>LOCATION</b></sub></td><td align="left">Surat, Gujarat</td></tr> <tr><td align="right"><sub><b>FOCUS</b></sub></td><td align="left">Analytics · BI · Data Science</td></tr> </table>
+<table> <tr><td align="right"><sub><b>NAME</b></sub></td><td align="left">Shaikh Ayan</td></tr> <tr><td align="right"><sub><b>ROLE</b></sub></td><td align="left">Data Analyst</td></tr> <tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher · 1.5 years in accounting</td></tr> <tr><td align="right"><sub><b>EDUCATION</b></sub></td><td align="left">BCA, 2nd Year</td></tr> <tr><td align="right"><sub><b>UNIVERSITY</b></sub></td><td align="left">Asian International University, Manipur</td></tr> <tr><td align="right"><sub><b>LOCATION</b></sub></td><td align="left">Surat, Gujarat</td></tr> <tr><td align="right"><sub><b>FOCUS</b></sub></td><td align="left">Analytics · BI · Data Science</td></tr> </table>
 
 </td> </tr> </table>
 </div>
@@ -70,34 +78,25 @@ My Tech Universe
 
 <sub><b>SKILL MATRIX</b></sub>
 
-<br/> <table width="100%"> <tr>
-<td width="50%">
+<sub>What I use daily, what I'm comfortable with, and what I'm still learning.</sub>
 
-| SKILL | LEVEL | NOTE |
-|---|---|---|
-| Advanced Excel | <code>█████████░ 90%</code> | pivot, lookup, dashboards |
-| Accounting | <code>█████████░ 90%</code> | 1.5 yrs hands-on |
-| Python | <code>████████░░ 80%</code> | cleaning, EDA, scripts |
-| SQL | <code>███████░░░ 70%</code> | joins, groups, reporting |
-| Pandas / NumPy | <code>███████░░░ 70%</code> | shaping data fast |
-| C / C++ / Java | <code>██████░░░░ 60%</code> | BCA fundamentals |
+<br/><br/>
 
-</td>
-<td width="50%">
-
-| SKILL | LEVEL | NOTE |
-|---|---|---|
-| Power BI + DAX | <code>███████░░░ 70%</code> | models, measures, visuals |
-| Matplotlib / Seaborn | <code>██████░░░░ 60%</code> | charts that explain |
-| Git & GitHub | <code>███████░░░ 70%</code> | version control, repos |
-| HTML / CSS | <code>██████░░░░ 60%</code> | simple web pages |
-| Scikit-learn | <code>█████░░░░░ 50%</code> | regression, clustering |
-| TensorFlow / PyTorch | <code>███░░░░░░░ 30%</code> | exploring, learning |
-
-</td>
-</tr> </table>
+&#x1F7E3; <b>Daily</b> &#8212; Advanced Excel &#183; Python &#183; SQL &#183; Pandas &#183; NumPy &#183; Power BI &#183; Accounting
 
 <br/>
+
+&#x1F535; <b>Comfortable</b> &#8212; Git &#183; GitHub &#183; Matplotlib &#183; Seaborn &#183; Scikit-learn &#183; C / C++ &#183; Java &#183; HTML / CSS
+
+<br/>
+
+&#x1F7E0; <b>Learning</b> &#8212; TensorFlow &#183; PyTorch &#183; Keras &#183; OpenCV &#183; Streamlit &#183; LangChain
+
+<br/><br/>
+
+<sub>&#x1F4A1; <b>Currently</b> &#8212; sharpening Power BI dashboards and exploring forecasting with Python.</sub>
+
+<br/><br/>
 
 <sub><b>LANGUAGES &amp; FUNDAMENTALS</b></sub>
 
@@ -174,7 +173,11 @@ Featured Projects
 
 <sub>Ideas in motion · experiments turned into built work</sub>
 
-<br/> <table width="100%"> <tr> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212750147-854a394f-fee9-4080-9770-78a4b7ece53f.gif" width="100%" alt="Animated multi-screen analysis"/></td> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="100%" alt="Animated project scene"/></td> <td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100%" alt="Animated skills"/></td> </tr> </table>
+<br/> <table width="100%"> <tr>
+<td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" width="100%" alt="Animated developer working at dual monitors"/></td>
+<td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="100%" alt="Animated cozy night coding scene"/></td>
+<td align="center" width="33%"><img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="100%" alt="Animated young developer working under a lamp"/></td>
+</tr> </table>
 
 <br/> <table width="100%"> <tr> <td width="50%" valign="top">
 <sub><b>PYTHON / PRODUCTIVITY</b></sub>
