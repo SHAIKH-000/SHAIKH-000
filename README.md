@@ -61,7 +61,7 @@ I believe good analysis is not about complicated charts. It is about making the 
 <table width="100%">
 <tr><td align="right"><sub><b>NAME</b></sub></td><td align="left"><b>Shaikh Ayan</b></td></tr>
 <tr><td align="right"><sub><b>ROLE</b></sub></td><td align="left"><b>Data Analyst</b></td></tr>
-<tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher · 1.5 years in accounting</td></tr>
+<tr><td align="right"><sub><b>EXPERIENCE</b></sub></td><td align="left">Fresher 
 <tr><td align="right"><sub><b>EDUCATION</b></sub></td><td align="left">BCA, 2nd Year</td></tr>
 <tr><td align="right"><sub><b>UNIVERSITY</b></sub></td><td align="left">Asian International University, Manipur</td></tr>
 <tr><td align="right"><sub><b>LOCATION</b></sub></td><td align="left">Surat, Gujarat</td></tr>
