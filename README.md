@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:0B1026,22:2A1B4F,48:3E8E9C,72:7A3E7E,88:D9667A,100:FAD7A0&height=300&section=header&text=SHAIKH%20AYAN&fontSize=70&fontColor=FFF1E0&fontAlignY=38&desc=DATA%20ANALYST%20%C2%B7%20DATA%20SCIENCE%20%C2%B7%20BUSINESS%20INTELLIGENCE&descSize=15&descAlignY=60&animation=fadeIn" alt="Shaikh Ayan - Data Analyst, Data Science and Business Intelligence"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=25&duration=2500&pause=850&color=D9667A&center=true&vCenter=true&width=720&lines=Data+Analyst;BCA+Student;Accounting+to+Analytics;Surat%2C+Gujarat;Building+With+Data"/>
+<img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=25&duration=2500&pause=850&color=D9667A&center=true&vCenter=true&width=720&lines=Data+Analyst;BCA+Student;Analytics;Surat%2C+Gujarat;Building+With+Data"/>
 
 <br/>
 
@@ -44,7 +44,7 @@ Hey,
 
 I'm <b>Shaikh Ayan</b> — a Data Analyst and BCA student who enjoys turning raw data into clear insights, useful dashboards, and better decisions.
 
-Before analytics, I spent <b>1.5 years in accounting</b>. That's where I learned accuracy, reconciliation, and care for the small details that change a final number. Now I bring that discipline into data — cleaning datasets, exploring patterns, and building reports that make the next decision easier.
+Before analytics, That's where I learned accuracy, reconciliation, and care for the small details that change a final number. Now I bring that discipline into data — cleaning datasets, exploring patterns, and building reports that make the next decision easier.
 
 I believe good analysis is not about complicated charts. It is about making the answer simple enough to act on.
 
